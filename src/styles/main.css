@@ -27,3 +27,6 @@
 @import './pages/partners.css';
 @import './pages/newsletter.css';
 @import './pages/courses.css';
+
+/* Archive (site closed) */
+@import './archive.css';

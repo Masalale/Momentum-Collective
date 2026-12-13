@@ -59,6 +59,10 @@ const isNotFoundPage = barbaNamespace === 'not-found';
     />
   </head>
   <body class={isNotFoundPage ? 'is-not-found' : undefined}>
+    <div class="archive-banner" role="note">
+      Momentum Collective has closed. This is the site as it was built. Forms and sign-ups are switched off.
+    </div>
+
     <nav class="main-nav" id="main-nav">
       <div class="nav-container">
         <a href="/" class="nav-logo">Momentum Collective</a>
@@ -103,33 +107,27 @@ const isNotFoundPage = barbaNamespace === 'not-found';
           <p class="footer-tagline">Build. Ship. Sell. Scale.</p>
 
           <div class="footer-social">
-            <a
-              href="https://www.linkedin.com/company/momentumlabsclg/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <span
               class="social-link"
+              role="img"
               aria-label="LinkedIn"
             >
               <i data-lucide="linkedin"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/momentumcollectiveclg"
-              target="_blank"
-              rel="noopener noreferrer"
+            </span>
+            <span
               class="social-link"
+              role="img"
               aria-label="Instagram"
             >
               <i data-lucide="instagram"></i>
-            </a>
-            <a
-              href="https://github.com/ivycommunity"
-              target="_blank"
-              rel="noopener noreferrer"
+            </span>
+            <span
               class="social-link"
+              role="img"
               aria-label="GitHub"
             >
               <i data-lucide="github"></i>
-            </a>
+            </span>
           </div>
 
           <p class="footer-copyright">

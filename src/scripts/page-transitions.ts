@@ -450,11 +450,10 @@ function initPage(container: HTMLElement): void {
     const renderStep1 = (data: CourseEntry): string => {
       const items = data.partner === 'panoramic'
         ? data.courses.map(c =>
-            `<li class="card-course-item js-popup-enquire-specific" data-course="${c.name}" role="button" tabindex="0">` +
+            `<li class="card-course-item">` +
               `<div class="card-course-item-content">` +
                 `<div class="card-course-item-header">` +
                   `<span class="card-course-list-name">${c.name}</span>` +
-                  `<span class="card-course-item-cta" aria-hidden="true">Enquire →</span>` +
                 `</div>` +
                 `<span class="card-course-list-desc">${c.desc}</span>` +
               `</div>` +
@@ -470,7 +469,7 @@ function initPage(container: HTMLElement): void {
         `<h3 class="course-popup-title">${data.title}</h3>` +
         `<p class="course-popup-meta">${data.meta}</p>` +
         `<ul class="card-course-list">${items}</ul>` +
-        `<button class="btn btn-primary course-popup-cta js-popup-enquire">` +
+        `<button class="btn btn-primary course-popup-cta js-popup-enquire" disabled>` +
           `${data.ctaText ?? 'Enquire About Enrolment'}` +
         `</button>`
       );
@@ -493,10 +492,10 @@ function initPage(container: HTMLElement): void {
             `<input type="hidden" name="partner" value="${partnerName}" />` +
             `<input type="hidden" name="source" value="/courses" />` +
             `<input type="hidden" name="to_email" value="${CONTACT_EMAIL}" />` +
-            `<input type="text" name="name" class="enquiry-input" placeholder="Your name" required />` +
-            `<input type="email" name="email" class="enquiry-input" placeholder="your@email.com" required />` +
-            `<textarea name="message" class="enquiry-textarea" rows="5">${defaultMsg}</textarea>` +
-            `<button type="submit" class="btn btn-primary enquiry-submit">Send Enquiry</button>` +
+            `<input type="text" name="name" class="enquiry-input" placeholder="Your name" required disabled />` +
+            `<input type="email" name="email" class="enquiry-input" placeholder="your@email.com" required disabled />` +
+            `<textarea name="message" class="enquiry-textarea" rows="5" disabled>${defaultMsg}</textarea>` +
+            `<button type="submit" class="btn btn-primary enquiry-submit" disabled>Send Enquiry</button>` +
           `</form>` +
           `<div class="enquiry-success" style="display:none">` +
             `<i data-lucide="check-circle-2"></i>` +

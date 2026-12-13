@@ -20,7 +20,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           maritime, education, and cloud infrastructure.
         </p>
         <div class="hero-buttons">
-          <a href="/contact?intent=general#contact-form-section" class="btn btn-primary btn-lg">
+          <a aria-disabled="true" class="btn btn-primary btn-lg">
             <span>Start a Conversation</span>
             <i data-lucide="arrow-right"></i>
           </a>
@@ -77,7 +77,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
               software
             </li>
           </ul>
-          <a href="/contact?service=cohorts&intent=developer#contact-form-section" class="programme-cta">
+          <a aria-disabled="true" class="programme-cta">
             Enquire about cohorts <i data-lucide="arrow-right"></i>
           </a>
         </div>
@@ -128,7 +128,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             </ul>
           </div>
 
-          <a href="/contact?service=masterclasses&intent=learn#contact-form-section" class="programme-cta">
+          <a aria-disabled="true" class="programme-cta">
             Enquire about masterclasses & hackathons <i
               data-lucide="arrow-right"></i>
           </a>
@@ -168,7 +168,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
               as our 44+ live products
             </li>
           </ul>
-          <a href="/contact?service=dev-contracts&intent=client#contact-form-section" class="programme-cta">
+          <a aria-disabled="true" class="programme-cta">
             Commission a build <i data-lucide="arrow-right"></i>
           </a>
         </div>
@@ -193,6 +193,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <div class="intent-grid">
         <button
           class="intent-card"
+          disabled
           data-intent="developer"
           data-scroll="cohorts"
           data-subject="Developer Cohort Application"
@@ -205,6 +206,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <button
           class="intent-card"
+          disabled
           data-intent="train"
           data-scroll="masterclasses"
           data-subject="Masterclass & Hackathon Enquiry"
@@ -223,6 +225,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <button
           class="intent-card"
+          disabled
           data-intent="partner"
           data-subject="Company Partnership Enquiry"
           data-body="Hi Momentum, we're a company interested in partnering with Momentum Collective."
@@ -234,6 +237,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <button
           class="intent-card"
+          disabled
           data-intent="client"
           data-scroll="dev-contracts"
           data-subject="Development Contract Enquiry"
@@ -259,7 +263,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         technology partner, start a conversation with Momentum.
       </p>
       <div class="flex items-center justify-center gap-sm">
-        <a href="/contact?intent=general#contact-form-section" class="btn btn-primary btn-lg">
+        <a aria-disabled="true" class="btn btn-primary btn-lg">
           <span>Start a Conversation</span><i data-lucide="arrow-right"></i>
         </a>
         <a href="/apps" class="btn btn-outline btn-lg"> See Our Products </a>

@@ -90,8 +90,9 @@ const linkedInPosts = [
             id="newsletter-email"
             class="newsletter-input"
             placeholder="your@email.com"
+          disabled
           />
-          <button type="submit" class="btn btn-primary btn-lg">
+          <button type="submit" class="btn btn-primary btn-lg" disabled>
             <span>Subscribe</span>
             <i data-lucide="arrow-right"></i>
           </button>
@@ -201,12 +202,9 @@ const linkedInPosts = [
       <div class="publication-container">
         {
           linkedInPosts.map((post) => (
-            <a
-              href={post.url}
-              target="_blank"
-              rel="noopener noreferrer"
+            <div
               class="article-row"
-                         >
+            >
               <div class="article-meta">
                 <time class="article-date" datetime={post.date} data-reltime>
                   {new Date(post.date).toLocaleDateString("en-GB", {
@@ -222,21 +220,14 @@ const linkedInPosts = [
                 <h3 class="article-title">{post.title}</h3>
                 <p class="article-excerpt">{post.excerpt}</p>
               </div>
-
-              <div class="article-action">
-                <span class="article-action-label">Read</span>
-                <i data-lucide="arrow-up-right" />
-              </div>
-            </a>
+            </div>
           ))
         }
       </div>
 
       <div class="newsletter-linkedin-cta">
         <a
-          href="https://www.linkedin.com/company/momentumlabsclg/"
-          target="_blank"
-          rel="noopener noreferrer"
+          aria-disabled="true"
           class="btn btn-primary btn-lg"
         >
           <span>Follow Us on LinkedIn</span>
@@ -257,7 +248,7 @@ const linkedInPosts = [
           lab.
         </p>
         <div class="cta-buttons">
-          <a href="/contact" class="btn btn-primary btn-lg">
+          <a aria-disabled="true" class="btn btn-primary btn-lg">
             <span>Partner With Us</span>
             <i data-lucide="arrow-right"></i>
           </a>

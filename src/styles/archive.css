@@ -1,0 +1,77 @@
+/* ============================================================
+   Archive — company closed, site kept as built.
+   Banner plus inert states for every form and sign-up CTA.
+   ============================================================ */
+
+.archive-banner {
+  padding: 0.6rem clamp(var(--space-sm), 4vw, var(--space-md));
+  background: var(--text-primary);
+  color: var(--bg-deep);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.05em;
+  text-align: center;
+}
+
+/* Sign-up links with their href removed */
+a[aria-disabled='true'],
+a[aria-disabled='true']:hover {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+a.btn-primary[aria-disabled='true']:hover {
+  background: var(--accent-ochre);
+}
+
+.programme-cta[aria-disabled='true']:hover {
+  gap: var(--space-xs);
+}
+
+/* Disabled buttons and form controls */
+.btn:disabled,
+.course-enquire-direct:disabled,
+.intent-card:disabled,
+.enquiry-input:disabled,
+.enquiry-textarea:disabled,
+.newsletter-input:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-primary:disabled:hover {
+  background: var(--accent-ochre);
+}
+
+.course-enquire-direct:disabled:hover {
+  background: transparent;
+  color: var(--accent-ochre);
+}
+
+.intent-card:disabled:hover {
+  border-color: var(--border-subtle);
+}
+
+/* Course popup rows no longer open an enquiry */
+.card-course-item {
+  cursor: default;
+}
+
+.card-course-item:hover {
+  background: none;
+}
+
+/* Former outbound links, now plain content */
+span.social-link:hover {
+  color: var(--text-muted);
+  border-color: var(--border-subtle);
+  transform: none;
+}
+
+div.article-row:hover {
+  background: none;
+}

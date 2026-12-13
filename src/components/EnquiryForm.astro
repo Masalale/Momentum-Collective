@@ -58,6 +58,7 @@ const defaultMessage = course
         class="enquiry-input"
         placeholder="Your name"
         required
+        disabled
       />
     </div>
 
@@ -69,12 +70,14 @@ const defaultMessage = course
         class="enquiry-input"
         placeholder="your@email.com"
         required
+        disabled
       />
     </div>
 
     <div class="enquiry-field">
       {!compact && <label class="enquiry-label">Message</label>}
       <textarea
+        disabled
         name="message"
         class="enquiry-textarea"
         rows={compact ? 2 : 4}
@@ -82,7 +85,7 @@ const defaultMessage = course
       >{defaultMessage}</textarea>
     </div>
 
-    <button type="submit" class="btn btn-primary enquiry-submit">
+    <button type="submit" class="btn btn-primary enquiry-submit" disabled>
       <span class="enquiry-submit-text">Send Enquiry</span>
       <i data-lucide="arrow-right"></i>
     </button>
